@@ -87,4 +87,5 @@ async def meme(ctx, categoria=None, raridad=None):
             f"Meme de {categoria} | Raridad: {raridad.upper()}",
             file=discord.File(img)
         )
+#prueba1
 bot.run("")
